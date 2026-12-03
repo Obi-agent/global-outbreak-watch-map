@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T23:55:10.497978+00:00",
-  "feature_count": 164,
+  "generated_at": "2026-12-03T05:04:30.741548+00:00",
+  "feature_count": 165,
   "incident_count": 54,
   "source_count": 8,
   "quality": {
@@ -11,21 +11,13 @@
     "sources_ok": 8,
     "sources_last_known_good": 0,
     "sources_error": 0,
-    "signals_current": 164,
+    "signals_current": 165,
     "signals_last_known_good": 0,
     "signals_quarantined": 1,
     "signals_rejected_noisy": 1,
     "incidents": 54
   },
   "quality_history": [
-    {
-      "date": "2026-11-18",
-      "score": 96,
-      "status": "Healthy",
-      "incidents": 57,
-      "signals": 168,
-      "sources_ok": 8
-    },
     {
       "date": "2026-11-19",
       "score": 97,
@@ -129,6 +121,14 @@
       "incidents": 54,
       "signals": 164,
       "sources_ok": 8
+    },
+    {
+      "date": "2026-12-03",
+      "score": 97,
+      "status": "Healthy",
+      "incidents": 54,
+      "signals": 165,
+      "sources_ok": 8
     }
   ],
   "source_status": [
@@ -143,8 +143,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 2.61,
-      "last_success_at": "2026-12-01T23:55:10.497978+00:00"
+      "elapsed_seconds": 4.33,
+      "last_success_at": "2026-12-03T05:04:30.741548+00:00"
     },
     {
       "id": "cdc-travel",
@@ -152,13 +152,13 @@
       "type": "National authority",
       "url": "https://wwwnc.cdc.gov/travel/rss/notices.xml",
       "status": "ok",
-      "items_seen": 25,
-      "features_added": 30,
+      "items_seen": 26,
+      "features_added": 31,
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.19,
-      "last_success_at": "2026-12-01T23:55:10.497978+00:00"
+      "elapsed_seconds": 0.07,
+      "last_success_at": "2026-12-03T05:04:30.741548+00:00"
     },
     {
       "id": "cdc-us-outbreaks",
@@ -171,8 +171,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 4.35,
-      "last_success_at": "2026-12-01T23:55:10.497978+00:00"
+      "elapsed_seconds": 2.82,
+      "last_success_at": "2026-12-03T05:04:30.741548+00:00"
     },
     {
       "id": "cdc-int-outbreaks",
@@ -185,8 +185,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 1,
-      "elapsed_seconds": 5.44,
-      "last_success_at": "2026-12-01T23:55:10.497978+00:00"
+      "elapsed_seconds": 4.96,
+      "last_success_at": "2026-12-03T05:04:30.741548+00:00"
     },
     {
       "id": "ecdc-cdtr",
@@ -200,7 +200,7 @@
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
       "elapsed_seconds": 0.3,
-      "last_success_at": "2026-12-01T23:55:10.497978+00:00"
+      "last_success_at": "2026-12-03T05:04:30.741548+00:00"
     },
     {
       "id": "paho-alerts",
@@ -213,8 +213,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 1,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 19.39,
-      "last_success_at": "2026-12-01T23:55:10.497978+00:00"
+      "elapsed_seconds": 1.06,
+      "last_success_at": "2026-12-03T05:04:30.741548+00:00"
     },
     {
       "id": "ukhsa-news",
@@ -227,8 +227,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 1.13,
-      "last_success_at": "2026-12-01T23:55:10.497978+00:00"
+      "elapsed_seconds": 0.04,
+      "last_success_at": "2026-12-03T05:04:30.741548+00:00"
     },
     {
       "id": "ukhsa-monitoring",
@@ -241,8 +241,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 38.05,
-      "last_success_at": "2026-12-01T23:55:10.497978+00:00"
+      "elapsed_seconds": 13.53,
+      "last_success_at": "2026-12-03T05:04:30.741548+00:00"
     }
   ]
 }
