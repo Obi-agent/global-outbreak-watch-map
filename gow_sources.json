@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T14:27:03.107473+00:00",
-  "feature_count": 170,
-  "incident_count": 56,
+  "generated_at": "2026-12-07T17:03:37.724390+00:00",
+  "feature_count": 169,
+  "incident_count": 55,
   "source_count": 8,
   "quality": {
     "status": "Healthy",
@@ -11,21 +11,13 @@
     "sources_ok": 8,
     "sources_last_known_good": 0,
     "sources_error": 0,
-    "signals_current": 170,
+    "signals_current": 169,
     "signals_last_known_good": 0,
     "signals_quarantined": 1,
     "signals_rejected_noisy": 1,
-    "incidents": 56
+    "incidents": 55
   },
   "quality_history": [
-    {
-      "date": "2026-11-22",
-      "score": 97,
-      "status": "Healthy",
-      "incidents": 52,
-      "signals": 160,
-      "sources_ok": 8
-    },
     {
       "date": "2026-11-23",
       "score": 97,
@@ -129,6 +121,14 @@
       "incidents": 56,
       "signals": 170,
       "sources_ok": 8
+    },
+    {
+      "date": "2026-12-07",
+      "score": 97,
+      "status": "Healthy",
+      "incidents": 55,
+      "signals": 169,
+      "sources_ok": 8
     }
   ],
   "source_status": [
@@ -143,8 +143,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 3.06,
-      "last_success_at": "2026-12-06T14:27:03.107473+00:00"
+      "elapsed_seconds": 2.54,
+      "last_success_at": "2026-12-07T17:03:37.724390+00:00"
     },
     {
       "id": "cdc-travel",
@@ -157,8 +157,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.07,
-      "last_success_at": "2026-12-06T14:27:03.107473+00:00"
+      "elapsed_seconds": 0.25,
+      "last_success_at": "2026-12-07T17:03:37.724390+00:00"
     },
     {
       "id": "cdc-us-outbreaks",
@@ -171,8 +171,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 2.43,
-      "last_success_at": "2026-12-06T14:27:03.107473+00:00"
+      "elapsed_seconds": 3.83,
+      "last_success_at": "2026-12-07T17:03:37.724390+00:00"
     },
     {
       "id": "cdc-int-outbreaks",
@@ -185,8 +185,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 1,
-      "elapsed_seconds": 5.02,
-      "last_success_at": "2026-12-06T14:27:03.107473+00:00"
+      "elapsed_seconds": 7.08,
+      "last_success_at": "2026-12-07T17:03:37.724390+00:00"
     },
     {
       "id": "ecdc-cdtr",
@@ -199,8 +199,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.38,
-      "last_success_at": "2026-12-06T14:27:03.107473+00:00"
+      "elapsed_seconds": 0.27,
+      "last_success_at": "2026-12-07T17:03:37.724390+00:00"
     },
     {
       "id": "paho-alerts",
@@ -213,8 +213,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 1,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 4.94,
-      "last_success_at": "2026-12-06T14:27:03.107473+00:00"
+      "elapsed_seconds": 14.37,
+      "last_success_at": "2026-12-07T17:03:37.724390+00:00"
     },
     {
       "id": "ukhsa-news",
@@ -227,8 +227,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.08,
-      "last_success_at": "2026-12-06T14:27:03.107473+00:00"
+      "elapsed_seconds": 0.06,
+      "last_success_at": "2026-12-07T17:03:37.724390+00:00"
     },
     {
       "id": "ukhsa-monitoring",
@@ -237,12 +237,12 @@
       "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
       "status": "ok",
       "items_seen": 46,
-      "features_added": 58,
+      "features_added": 57,
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 16.37,
-      "last_success_at": "2026-12-06T14:27:03.107473+00:00"
+      "elapsed_seconds": 15.23,
+      "last_success_at": "2026-12-07T17:03:37.724390+00:00"
     }
   ]
 }
