@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T18:59:38.129445+00:00",
-  "feature_count": 169,
-  "incident_count": 55,
+  "generated_at": "2026-12-10T20:55:18.115684+00:00",
+  "feature_count": 170,
+  "incident_count": 56,
   "source_count": 8,
   "quality": {
     "status": "Healthy",
@@ -11,21 +11,13 @@
     "sources_ok": 8,
     "sources_last_known_good": 0,
     "sources_error": 0,
-    "signals_current": 169,
+    "signals_current": 170,
     "signals_last_known_good": 0,
     "signals_quarantined": 1,
     "signals_rejected_noisy": 1,
-    "incidents": 55
+    "incidents": 56
   },
   "quality_history": [
-    {
-      "date": "2026-11-25",
-      "score": 97,
-      "status": "Healthy",
-      "incidents": 54,
-      "signals": 161,
-      "sources_ok": 8
-    },
     {
       "date": "2026-11-26",
       "score": 97,
@@ -129,6 +121,14 @@
       "incidents": 55,
       "signals": 169,
       "sources_ok": 8
+    },
+    {
+      "date": "2026-12-10",
+      "score": 97,
+      "status": "Healthy",
+      "incidents": 56,
+      "signals": 170,
+      "sources_ok": 8
     }
   ],
   "source_status": [
@@ -139,12 +139,12 @@
       "url": "https://cms.who.int/api/hubs/diseaseoutbreaknews?%24top=100&%24orderby=PublicationDateAndTime%20desc",
       "status": "ok",
       "items_seen": 100,
-      "features_added": 45,
+      "features_added": 42,
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 2.46,
-      "last_success_at": "2026-12-09T18:59:38.129445+00:00"
+      "elapsed_seconds": 5.47,
+      "last_success_at": "2026-12-10T20:55:18.115684+00:00"
     },
     {
       "id": "cdc-travel",
@@ -153,12 +153,12 @@
       "url": "https://wwwnc.cdc.gov/travel/rss/notices.xml",
       "status": "ok",
       "items_seen": 27,
-      "features_added": 31,
+      "features_added": 33,
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.17,
-      "last_success_at": "2026-12-09T18:59:38.129445+00:00"
+      "elapsed_seconds": 0.24,
+      "last_success_at": "2026-12-10T20:55:18.115684+00:00"
     },
     {
       "id": "cdc-us-outbreaks",
@@ -171,8 +171,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 6.92,
-      "last_success_at": "2026-12-09T18:59:38.129445+00:00"
+      "elapsed_seconds": 6.25,
+      "last_success_at": "2026-12-10T20:55:18.115684+00:00"
     },
     {
       "id": "cdc-int-outbreaks",
@@ -185,8 +185,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 1,
-      "elapsed_seconds": 5.73,
-      "last_success_at": "2026-12-09T18:59:38.129445+00:00"
+      "elapsed_seconds": 5.49,
+      "last_success_at": "2026-12-10T20:55:18.115684+00:00"
     },
     {
       "id": "ecdc-cdtr",
@@ -199,8 +199,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.61,
-      "last_success_at": "2026-12-09T18:59:38.129445+00:00"
+      "elapsed_seconds": 0.39,
+      "last_success_at": "2026-12-10T20:55:18.115684+00:00"
     },
     {
       "id": "paho-alerts",
@@ -213,8 +213,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 1,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 19.72,
-      "last_success_at": "2026-12-09T18:59:38.129445+00:00"
+      "elapsed_seconds": 9.39,
+      "last_success_at": "2026-12-10T20:55:18.115684+00:00"
     },
     {
       "id": "ukhsa-news",
@@ -227,8 +227,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.29,
-      "last_success_at": "2026-12-09T18:59:38.129445+00:00"
+      "elapsed_seconds": 0.67,
+      "last_success_at": "2026-12-10T20:55:18.115684+00:00"
     },
     {
       "id": "ukhsa-monitoring",
@@ -236,13 +236,13 @@
       "type": "National authority",
       "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
       "status": "ok",
-      "items_seen": 46,
-      "features_added": 57,
+      "items_seen": 47,
+      "features_added": 59,
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 18.86,
-      "last_success_at": "2026-12-09T18:59:38.129445+00:00"
+      "elapsed_seconds": 29.42,
+      "last_success_at": "2026-12-10T20:55:18.115684+00:00"
     }
   ]
 }
