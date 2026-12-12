@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T21:59:30.915572+00:00",
-  "feature_count": 171,
-  "incident_count": 56,
+  "generated_at": "2026-12-12T20:45:58.751461+00:00",
+  "feature_count": 172,
+  "incident_count": 57,
   "source_count": 8,
   "quality": {
     "status": "Healthy",
@@ -11,21 +11,13 @@
     "sources_ok": 8,
     "sources_last_known_good": 0,
     "sources_error": 0,
-    "signals_current": 171,
+    "signals_current": 172,
     "signals_last_known_good": 0,
     "signals_quarantined": 1,
-    "signals_rejected_noisy": 1,
-    "incidents": 56
+    "signals_rejected_noisy": 0,
+    "incidents": 57
   },
   "quality_history": [
-    {
-      "date": "2026-11-27",
-      "score": 97,
-      "status": "Healthy",
-      "incidents": 53,
-      "signals": 164,
-      "sources_ok": 8
-    },
     {
       "date": "2026-11-28",
       "score": 97,
@@ -129,6 +121,14 @@
       "incidents": 56,
       "signals": 171,
       "sources_ok": 8
+    },
+    {
+      "date": "2026-12-12",
+      "score": 97,
+      "status": "Healthy",
+      "incidents": 57,
+      "signals": 172,
+      "sources_ok": 8
     }
   ],
   "source_status": [
@@ -143,8 +143,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 2.33,
-      "last_success_at": "2026-12-11T21:59:30.915572+00:00"
+      "elapsed_seconds": 1.46,
+      "last_success_at": "2026-12-12T20:45:58.751461+00:00"
     },
     {
       "id": "cdc-travel",
@@ -157,8 +157,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.11,
-      "last_success_at": "2026-12-11T21:59:30.915572+00:00"
+      "elapsed_seconds": 0.12,
+      "last_success_at": "2026-12-12T20:45:58.751461+00:00"
     },
     {
       "id": "cdc-us-outbreaks",
@@ -171,8 +171,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 4.19,
-      "last_success_at": "2026-12-11T21:59:30.915572+00:00"
+      "elapsed_seconds": 2.45,
+      "last_success_at": "2026-12-12T20:45:58.751461+00:00"
     },
     {
       "id": "cdc-int-outbreaks",
@@ -185,8 +185,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 1,
-      "elapsed_seconds": 5.18,
-      "last_success_at": "2026-12-11T21:59:30.915572+00:00"
+      "elapsed_seconds": 5.63,
+      "last_success_at": "2026-12-12T20:45:58.751461+00:00"
     },
     {
       "id": "ecdc-cdtr",
@@ -199,8 +199,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.22,
-      "last_success_at": "2026-12-11T21:59:30.915572+00:00"
+      "elapsed_seconds": 0.48,
+      "last_success_at": "2026-12-12T20:45:58.751461+00:00"
     },
     {
       "id": "paho-alerts",
@@ -209,12 +209,12 @@
       "url": "https://www.paho.org/en/epidemiological-alerts-and-updates",
       "status": "ok",
       "items_seen": 17,
-      "features_added": 16,
+      "features_added": 17,
       "features_carried_forward": 0,
-      "skipped_noisy": 1,
+      "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 5.69,
-      "last_success_at": "2026-12-11T21:59:30.915572+00:00"
+      "elapsed_seconds": 15.79,
+      "last_success_at": "2026-12-12T20:45:58.751461+00:00"
     },
     {
       "id": "ukhsa-news",
@@ -227,8 +227,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.12,
-      "last_success_at": "2026-12-11T21:59:30.915572+00:00"
+      "elapsed_seconds": 0.65,
+      "last_success_at": "2026-12-12T20:45:58.751461+00:00"
     },
     {
       "id": "ukhsa-monitoring",
@@ -241,8 +241,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 15.95,
-      "last_success_at": "2026-12-11T21:59:30.915572+00:00"
+      "elapsed_seconds": 38.82,
+      "last_success_at": "2026-12-12T20:45:58.751461+00:00"
     }
   ]
 }
