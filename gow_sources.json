@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:44:08.371177+00:00",
+  "generated_at": "2026-12-23T12:21:16.618862+00:00",
   "feature_count": 173,
   "incident_count": 60,
   "source_count": 8,
@@ -18,14 +18,6 @@
     "incidents": 60
   },
   "quality_history": [
-    {
-      "date": "2026-12-08",
-      "score": 97,
-      "status": "Healthy",
-      "incidents": 55,
-      "signals": 169,
-      "sources_ok": 8
-    },
     {
       "date": "2026-12-09",
       "score": 97,
@@ -129,6 +121,14 @@
       "incidents": 60,
       "signals": 173,
       "sources_ok": 8
+    },
+    {
+      "date": "2026-12-23",
+      "score": 97,
+      "status": "Healthy",
+      "incidents": 60,
+      "signals": 173,
+      "sources_ok": 8
     }
   ],
   "source_status": [
@@ -143,8 +143,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 2.73,
-      "last_success_at": "2026-12-22T12:44:08.371177+00:00"
+      "elapsed_seconds": 2.81,
+      "last_success_at": "2026-12-23T12:21:16.618862+00:00"
     },
     {
       "id": "cdc-travel",
@@ -157,8 +157,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.08,
-      "last_success_at": "2026-12-22T12:44:08.371177+00:00"
+      "elapsed_seconds": 0.12,
+      "last_success_at": "2026-12-23T12:21:16.618862+00:00"
     },
     {
       "id": "cdc-us-outbreaks",
@@ -171,8 +171,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 2.69,
-      "last_success_at": "2026-12-22T12:44:08.371177+00:00"
+      "elapsed_seconds": 3.03,
+      "last_success_at": "2026-12-23T12:21:16.618862+00:00"
     },
     {
       "id": "cdc-int-outbreaks",
@@ -185,8 +185,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 1,
-      "elapsed_seconds": 4.93,
-      "last_success_at": "2026-12-22T12:44:08.371177+00:00"
+      "elapsed_seconds": 5.09,
+      "last_success_at": "2026-12-23T12:21:16.618862+00:00"
     },
     {
       "id": "ecdc-cdtr",
@@ -199,8 +199,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.39,
-      "last_success_at": "2026-12-22T12:44:08.371177+00:00"
+      "elapsed_seconds": 0.31,
+      "last_success_at": "2026-12-23T12:21:16.618862+00:00"
     },
     {
       "id": "paho-alerts",
@@ -213,8 +213,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 29.51,
-      "last_success_at": "2026-12-22T12:44:08.371177+00:00"
+      "elapsed_seconds": 1.19,
+      "last_success_at": "2026-12-23T12:21:16.618862+00:00"
     },
     {
       "id": "ukhsa-news",
@@ -227,8 +227,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.08,
-      "last_success_at": "2026-12-22T12:44:08.371177+00:00"
+      "elapsed_seconds": 0.24,
+      "last_success_at": "2026-12-23T12:21:16.618862+00:00"
     },
     {
       "id": "ukhsa-monitoring",
@@ -241,8 +241,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 8.88,
-      "last_success_at": "2026-12-22T12:44:08.371177+00:00"
+      "elapsed_seconds": 9.36,
+      "last_success_at": "2026-12-23T12:21:16.618862+00:00"
     }
   ]
 }
