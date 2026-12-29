@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T14:22:42.093394+00:00",
-  "feature_count": 167,
-  "incident_count": 59,
+  "generated_at": "2026-12-29T13:34:57.399656+00:00",
+  "feature_count": 166,
+  "incident_count": 58,
   "source_count": 8,
   "quality": {
     "status": "Healthy",
@@ -11,21 +11,13 @@
     "sources_ok": 8,
     "sources_last_known_good": 0,
     "sources_error": 0,
-    "signals_current": 167,
+    "signals_current": 166,
     "signals_last_known_good": 0,
     "signals_quarantined": 1,
     "signals_rejected_noisy": 0,
-    "incidents": 59
+    "incidents": 58
   },
   "quality_history": [
-    {
-      "date": "2026-12-14",
-      "score": 97,
-      "status": "Healthy",
-      "incidents": 57,
-      "signals": 169,
-      "sources_ok": 8
-    },
     {
       "date": "2026-12-16",
       "score": 97,
@@ -129,6 +121,14 @@
       "incidents": 59,
       "signals": 167,
       "sources_ok": 8
+    },
+    {
+      "date": "2026-12-29",
+      "score": 97,
+      "status": "Healthy",
+      "incidents": 58,
+      "signals": 166,
+      "sources_ok": 8
     }
   ],
   "source_status": [
@@ -143,8 +143,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 41.05,
-      "last_success_at": "2026-12-28T14:22:42.093394+00:00"
+      "elapsed_seconds": 1.08,
+      "last_success_at": "2026-12-29T13:34:57.399656+00:00"
     },
     {
       "id": "cdc-travel",
@@ -152,13 +152,13 @@
       "type": "National authority",
       "url": "https://wwwnc.cdc.gov/travel/rss/notices.xml",
       "status": "ok",
-      "items_seen": 28,
-      "features_added": 34,
+      "items_seen": 27,
+      "features_added": 33,
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.09,
-      "last_success_at": "2026-12-28T14:22:42.093394+00:00"
+      "elapsed_seconds": 0.12,
+      "last_success_at": "2026-12-29T13:34:57.399656+00:00"
     },
     {
       "id": "cdc-us-outbreaks",
@@ -171,8 +171,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 3.48,
-      "last_success_at": "2026-12-28T14:22:42.093394+00:00"
+      "elapsed_seconds": 3.26,
+      "last_success_at": "2026-12-29T13:34:57.399656+00:00"
     },
     {
       "id": "cdc-int-outbreaks",
@@ -185,8 +185,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 1,
-      "elapsed_seconds": 5.25,
-      "last_success_at": "2026-12-28T14:22:42.093394+00:00"
+      "elapsed_seconds": 4.96,
+      "last_success_at": "2026-12-29T13:34:57.399656+00:00"
     },
     {
       "id": "ecdc-cdtr",
@@ -199,8 +199,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.44,
-      "last_success_at": "2026-12-28T14:22:42.093394+00:00"
+      "elapsed_seconds": 0.47,
+      "last_success_at": "2026-12-29T13:34:57.399656+00:00"
     },
     {
       "id": "paho-alerts",
@@ -213,8 +213,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 3.38,
-      "last_success_at": "2026-12-28T14:22:42.093394+00:00"
+      "elapsed_seconds": 1.19,
+      "last_success_at": "2026-12-29T13:34:57.399656+00:00"
     },
     {
       "id": "ukhsa-news",
@@ -227,8 +227,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 0.18,
-      "last_success_at": "2026-12-28T14:22:42.093394+00:00"
+      "elapsed_seconds": 0.22,
+      "last_success_at": "2026-12-29T13:34:57.399656+00:00"
     },
     {
       "id": "ukhsa-monitoring",
@@ -241,8 +241,8 @@
       "features_carried_forward": 0,
       "skipped_noisy": 0,
       "skipped_quarantined": 0,
-      "elapsed_seconds": 33.34,
-      "last_success_at": "2026-12-28T14:22:42.093394+00:00"
+      "elapsed_seconds": 8.77,
+      "last_success_at": "2026-12-29T13:34:57.399656+00:00"
     }
   ]
 }
